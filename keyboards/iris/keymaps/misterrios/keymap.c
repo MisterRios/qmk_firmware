@@ -19,9 +19,6 @@ enum custom_keycodes {
   ADJUST,
 };
 
-// German Layout Keyboard Symbols
-#define DE_QUES LSFT(KC_MINS) // ?
-#define DE_TLDE RALT(KC_RBRC) // ~ (
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
@@ -31,7 +28,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
      DE_CIRC, KC_1,    KC_2,    KC_3,    KC_4,    KC_5,                               KC_6,    KC_7,    KC_8,    KC_9,    KC_0,    DE_ACUT,
   //├────────┼────────┼────────┼────────┼────────┼────────┤                          ├────────┼────────┼────────┼────────┼────────┼────────┤
   //| Esc    | Q      | W      | F      | P      | G      |                          | J      | L      | U      | Z      | <      | +      |
-     KC_ESC,  KC_Q,    KC_W,    KC_F,    KC_P,    KC_G,                               KC_J,    KC_L,    KC_U,    DE_Z,    DE_LESS, DE_PLUS,
+     KC_ESC,  KC_Q,    KC_W,    KC_F,    KC_P,    KC_G,                               KC_J,    KC_L,    KC_U,    DE_Z,    DE_LABK, DE_PLUS,
   //├────────┼────────┼────────┼────────┼────────┼────────┤                          ├────────┼────────┼────────┼────────┼────────┼────────┤
   //| Tab    | A      | R      | S      | T      | D      |                          | H      | N      | E      | I      | O      | #      |
      KC_TAB,  KC_A,    KC_R,    KC_S,    KC_T,    KC_D,                               KC_H,    KC_N,    KC_E,    KC_I,    KC_O,    DE_HASH,
@@ -40,7 +37,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
      KC_LSFT, DE_Y,    KC_X,    KC_C,    KC_V,    KC_B,    KC_LALT,          KC_SPC,  KC_K,    KC_M,    KC_COMM, KC_DOT,  DE_MINS, KC_RSFT,
   //└────────┴────────┴────────┴───┬────┴───┬────┴───┬────┴───┬────┘        └───┬────┴───┬────┴───┬────┴───┬────┴────────┴────────┴────────┘
   //                               | Super  | Lower  |Ctrl/Ent|                 | Space  | Raise  | GUI    |
-                                    KC_LGUI, LOWER,   CTL_T(KC_ENT),             KC_SPC,  RAISE,   GUI
+                                   KC_LGUI, LOWER,   CTL_T(KC_ENT),             KC_SPC,  RAISE,   GUI
                                 // └────────┴────────┴────────┘                 └────────┴────────┴────────┘
   ),
 
@@ -55,7 +52,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   //|        |        |        |        |        |        |                          | Left   | @      | €      | 4      | 5      | 6      |
      _______, _______, _______, _______, _______, _______,                            KC_LEFT, DE_AT,   DE_EURO, KC_P4,   KC_P5,   KC_P6,
   //├────────┼────────┼────────┼────────┼────────┼────────┼────────┐        ┌────────┼────────┼────────┼────────┼────────┼────────┼────────┤
-  //|        |        |        | Ctrl   |        |        | F12    |        | Bsp    | Up     |        |        | 1      | 2      | 3      |
+  //|        |        |        |        |        |        | F12    |        | Bsp    | Up     |        |        | 1      | 2      | 3      |
      _______, _______, _______, _______, _______, _______, CTL_T(KC_F12),    KC_BSPC, KC_UP,   _______, _______, KC_P1,   KC_P2,   KC_P3,
   //└────────┴────────┴────────┴───┬────┴───┬────┴───┬────┴───┬────┘        └───┬────┴───┬────┴───┬────┴───┬────┴────────┴────────┴────────┘
   //                               |        |        | Delete |                 | Bsp    |        | 0      |
